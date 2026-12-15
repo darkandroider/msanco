@@ -1,0 +1,14 @@
+PROPUESTA WEB M.SANCO
+
+- Abre index.html en tu navegador para ver la web.
+- Mantén la carpeta assets junto a index.html.
+- La imagen principal está incluida en assets/cleanroom-hero.webp.
+- Las seis imágenes de producto se cargan desde la web actual msanco.com.
+- El formulario prepara un email a info@msanco.com; no tiene backend ni almacena datos.
+
+Antes de publicar:
+1. Confirmar textos comerciales y alcance exacto de cada producto.
+2. Sustituir el logotipo tipográfico provisional por el logotipo corporativo oficial.
+3. Revisar teléfonos, correos y direcciones.
+4. Conectar el formulario a un servicio/backend seguro si se quiere recibir solicitudes sin abrir el programa de correo.
+5. Revisar aviso legal, privacidad, cookies y analítica según los servicios que se instalen.
